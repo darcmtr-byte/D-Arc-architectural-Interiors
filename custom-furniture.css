@@ -1,0 +1,1074 @@
+.custom-furniture-page {
+  --ink: #050505;
+  --paper: #fff;
+  --highlight: #fff000;
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.custom-furniture-page *,
+.custom-furniture-page *::before,
+.custom-furniture-page *::after {
+  box-sizing: border-box;
+}
+
+.custom-furniture-page img {
+  display: block;
+  max-width: 100%;
+}
+
+.custom-furniture-page a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.custom-furniture-page button,
+.custom-furniture-page input {
+  font: inherit;
+}
+
+.custom-furniture-page .site-header {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  min-height: 90px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 34px;
+  padding: 18px max(2.3vw, calc((100vw - 1600px) / 2));
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.custom-furniture-page .brand {
+  flex: 0 0 170px;
+}
+
+.custom-furniture-page .brand img {
+  width: 150px;
+  height: auto;
+}
+
+.custom-furniture-page .primary-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: clamp(18px, 2.4vw, 38px);
+  margin-left: auto;
+}
+
+.custom-furniture-page .primary-nav a {
+  position: relative;
+  padding-block: 8px;
+  font-size: 13px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.custom-furniture-page .primary-nav a::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  background: var(--highlight);
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 180ms ease;
+}
+
+.custom-furniture-page .primary-nav a:hover::after,
+.custom-furniture-page .primary-nav a:focus-visible::after,
+.custom-furniture-page .primary-nav a.is-current::after {
+  transform: scaleX(1);
+}
+
+.custom-furniture-page .header-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.custom-furniture-page .icon-button {
+  display: inline-flex;
+  width: 30px;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.custom-furniture-page .search-toggle svg {
+  width: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+}
+
+.custom-furniture-page .menu-toggle {
+  flex-direction: column;
+  gap: 5px;
+}
+
+.custom-furniture-page .menu-toggle span {
+  width: 20px;
+  height: 1px;
+  background: currentColor;
+  transition: transform 180ms ease;
+}
+
+.custom-furniture-page .menu-toggle[aria-expanded="true"] span:first-child {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.custom-furniture-page .menu-toggle[aria-expanded="true"] span:nth-child(2) {
+  opacity: 0;
+}
+
+.custom-furniture-page .menu-toggle[aria-expanded="true"] span:last-child {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
+.custom-furniture-page .site-search {
+  position: absolute;
+  top: 100%;
+  right: max(2.3vw, calc((100vw - 1600px) / 2));
+  display: flex;
+  width: min(420px, 91vw);
+  gap: 8px;
+  padding: 12px;
+  background: var(--ink);
+  box-shadow: 0 10px 24px rgb(0 0 0 / 22%);
+}
+
+.custom-furniture-page .site-search[hidden] {
+  display: none;
+}
+
+.custom-furniture-page .site-search input {
+  min-width: 0;
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #6f6f6f;
+  background: #171717;
+  color: var(--paper);
+}
+
+.custom-furniture-page .site-search button {
+  padding: 10px 14px;
+  border: 0;
+  background: var(--highlight);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.custom-furniture-page .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.custom-furniture-page .custom-hero,
+.custom-furniture-page .custom-intro {
+  width: min(100% - 4.6vw, 1680px);
+  margin-inline: auto;
+}
+
+.custom-furniture-page .custom-hero {
+  display: flex;
+  min-height: clamp(300px, 28.7vw, 500px);
+  align-items: center;
+  margin-top: 26px;
+  overflow: hidden;
+  border-radius: 20px;
+  background:
+    linear-gradient(rgb(0 0 0 / 58%), rgb(0 0 0 / 58%)),
+    url("images/customised-furniture-modern-living-room-design.webp") center 48% / cover no-repeat;
+  color: var(--paper);
+}
+
+.custom-furniture-page .custom-hero__content {
+  width: 100%;
+  padding: clamp(32px, 4vw, 60px);
+}
+
+.custom-furniture-page .custom-hero__content p {
+  margin: 0 0 4px;
+  font-size: clamp(13px, 1.25vw, 18px);
+  letter-spacing: 0.02em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.custom-furniture-page .custom-hero h1 {
+  margin: 0;
+  font-size: clamp(40px, 4.7vw, 74px);
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
+}
+
+.custom-furniture-page .custom-intro {
+  padding: clamp(28px, 3vw, 44px) 0 clamp(58px, 7vw, 102px);
+}
+
+.custom-furniture-page .custom-intro p {
+  margin: 0;
+  font-size: clamp(18px, 2vw, 29px);
+  line-height: 1.4;
+  text-align: justify;
+}
+
+.custom-furniture-page .custom-dark-content {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.custom-furniture-page .custom-story {
+  width: min(100% - 4.6vw, 1680px);
+  margin-inline: auto;
+  padding: clamp(70px, 7.2vw, 104px) 0 56px;
+}
+
+.custom-furniture-page .custom-story__lead {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.08fr);
+  gap: 14px;
+  align-items: stretch;
+}
+
+.custom-furniture-page .custom-story__copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.custom-furniture-page .custom-story__card {
+  align-self: stretch;
+  padding: clamp(24px, 2.3vw, 36px);
+  border-radius: 18px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.custom-furniture-page .custom-story__copy-image {
+  width: 100%;
+  min-height: 0;
+  flex: 1 1 0;
+  border-radius: 18px;
+  object-fit: cover;
+}
+
+.custom-furniture-page .custom-story__card h2 {
+  margin: 0 0 10px;
+  font-size: clamp(36px, 3.55vw, 52px);
+  font-weight: 400;
+  line-height: 1.28;
+  text-transform: uppercase;
+}
+
+.custom-furniture-page .custom-story__card p,
+.custom-furniture-page .custom-story__statement p {
+  margin: 0;
+  font-size: clamp(16px, 1.7vw, 24px);
+  line-height: 1.42;
+  text-align: justify;
+}
+
+.custom-furniture-page .custom-story__visuals {
+  display: grid;
+  min-height: 465px;
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.custom-furniture-page .custom-story__visuals img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  border-radius: 18px;
+  object-fit: cover;
+}
+
+.custom-furniture-page .custom-story__statement {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.08fr);
+  gap: 14px;
+  align-items: center;
+  margin-top: 14px;
+}
+
+.custom-furniture-page .custom-story__statement h2 {
+  margin: 0;
+  padding-right: 12px;
+  font-size: clamp(40px, 4.3vw, 62px);
+  font-weight: 400;
+  line-height: 1.38;
+  text-align: right;
+  text-transform: uppercase;
+}
+
+.custom-furniture-page .custom-story__statement p {
+  padding: clamp(22px, 2vw, 30px);
+  border-radius: 18px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.custom-furniture-page .custom-categories {
+  padding-top: clamp(58px, 6vw, 92px);
+}
+
+.custom-furniture-page .custom-categories__grid {
+  display: grid;
+  gap: clamp(12px, 1.4vw, 20px);
+}
+
+.custom-furniture-page .custom-category-row {
+  display: grid;
+  width: 95.5%;
+  margin-inline: auto;
+  align-items: start;
+  grid-template-columns: 1.25fr 1fr 1fr .85fr;
+  gap: clamp(10px, 1.3vw, 16px);
+}
+
+.custom-furniture-page .custom-category-row--second {
+  grid-template-columns: .75fr 1.35fr .75fr 1.05fr;
+}
+
+.custom-furniture-page .custom-category-row--third {
+  grid-template-columns: 1.15fr 1fr 1.1fr .9fr;
+}
+
+.custom-furniture-page .custom-category {
+  overflow: hidden;
+  padding: clamp(18px, 1.8vw, 26px);
+  border-radius: 18px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.custom-furniture-page .custom-category h3 {
+  margin: 0 0 12px;
+  font-size: clamp(18px, 1.7vw, 25px);
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.custom-furniture-page .custom-category p {
+  margin: 0;
+  font-size: clamp(14px, 1.35vw, 19px);
+  line-height: 1.4;
+  text-align: justify;
+}
+
+.custom-furniture-page .custom-category__image {
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  object-fit: cover;
+  aspect-ratio: 1 / 1;
+}
+
+.custom-furniture-page .custom-category--bedroom-image {
+  aspect-ratio: 0.93;
+}
+
+.custom-furniture-page .custom-category--living-image {
+  aspect-ratio: 0.77;
+}
+
+.custom-furniture-page .custom-category--dining-image {
+  aspect-ratio: 0.77;
+}
+
+.custom-furniture-page .custom-category--office-image {
+  aspect-ratio: 0.72;
+}
+
+.custom-furniture-page .custom-category--storage-image {
+  aspect-ratio: 0.64;
+}
+
+.custom-furniture-page .custom-category--specialty-image {
+  aspect-ratio: 0.62;
+}
+
+.custom-furniture-page .custom-materials {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(300px, 0.75fr);
+  gap: clamp(28px, 5vw, 72px);
+  align-items: center;
+  padding-top: clamp(70px, 7vw, 104px);
+}
+
+.custom-furniture-page .custom-materials__copy {
+  padding-left: clamp(18px, 5vw, 72px);
+}
+
+.custom-furniture-page .custom-materials h2 {
+  margin: 0 0 20px;
+  font-size: clamp(42px, 4.6vw, 66px);
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.custom-furniture-page .custom-materials p {
+  max-width: 680px;
+  margin: 0;
+  font-size: clamp(14px, 1.25vw, 17px);
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.custom-furniture-page .custom-materials a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 28px;
+  font-size: clamp(19px, 1.8vw, 25px);
+  font-weight: 700;
+}
+
+.custom-furniture-page .custom-materials a span {
+  font-size: 1.15em;
+}
+
+.custom-furniture-page .custom-materials > img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 18px;
+  object-fit: cover;
+}
+
+.custom-furniture-page .custom-planning {
+  padding: clamp(42px, 5vw, 72px) 4.5vw;
+  background:
+    linear-gradient(rgb(0 0 0 / 76%), rgb(0 0 0 / 76%)),
+    url("images/customised-living-room-sofa-and-furniture-design.webp") center 48% / cover no-repeat;
+  color: var(--paper);
+}
+
+.custom-furniture-page .custom-planning__inner {
+  width: min(100%, 960px);
+  margin-inline: auto;
+}
+
+.custom-furniture-page .custom-planning h2 {
+  margin: 0 0 20px;
+  font-size: clamp(30px, 3.2vw, 46px);
+  font-weight: 400;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.custom-furniture-page .custom-planning h2 strong {
+  color: var(--highlight);
+  font-weight: 700;
+}
+
+.custom-furniture-page .custom-planning p {
+  margin: 0 0 18px;
+  font-size: clamp(15px, 1.5vw, 20px);
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.custom-furniture-page .custom-planning p:last-child {
+  margin-bottom: 0;
+}
+
+.custom-furniture-page .custom-faq {
+  padding: 34px max(2.3vw, calc((100vw - 1680px) / 2)) 56px;
+  background:
+    linear-gradient(rgb(0 0 0 / 68%), rgb(0 0 0 / 72%)),
+    url("images/custom-furniture-faq.webp") center 48% / cover no-repeat;
+  color: var(--paper);
+}
+
+.custom-furniture-page .custom-faq__inner {
+  width: min(100%, 1680px);
+  margin-inline: auto;
+}
+
+.custom-furniture-page .custom-faq h2 {
+  margin: 0;
+  font-size: clamp(48px, 5vw, 72px);
+  font-weight: 700;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.custom-furniture-page .custom-faq__subtitle {
+  margin: 5px 0 34px;
+  font-size: clamp(19px, 2vw, 28px);
+  text-align: center;
+}
+
+.custom-furniture-page .custom-faq__list {
+  display: grid;
+  width: min(58vw, 1000px);
+  gap: 16px;
+  margin-inline: auto;
+}
+
+.custom-furniture-page .custom-faq__item {
+  overflow: hidden;
+  border-radius: 13px;
+  background: #777;
+}
+
+.custom-furniture-page .custom-faq__item h3 {
+  margin: 0;
+}
+
+.custom-furniture-page .custom-faq__question {
+  display: flex;
+  width: 100%;
+  min-height: 56px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 13px 20px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font-size: clamp(15px, 1.55vw, 21px);
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.custom-furniture-page .custom-faq__question .faq-toggle-icon {
+  flex: 0 0 auto;
+  font-size: 27px;
+  line-height: 1;
+}
+
+.custom-furniture-page .custom-faq__answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 260ms ease;
+}
+
+.custom-furniture-page .custom-faq__answer > div {
+  overflow: hidden;
+}
+
+.custom-furniture-page .custom-faq__answer p {
+  margin: 0;
+  padding: 0 20px;
+  font-size: 16px;
+  line-height: 1.55;
+  opacity: 0;
+  transition: opacity 180ms ease, padding 260ms ease;
+}
+
+.custom-furniture-page .custom-faq__item.is-open .custom-faq__answer {
+  grid-template-rows: 1fr;
+}
+
+.custom-furniture-page .custom-faq__item.is-open .custom-faq__answer p {
+  padding-bottom: 18px;
+  opacity: 1;
+}
+
+.custom-furniture-page .custom-faq__contact {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  width: min(58vw, 1000px);
+  margin: 38px auto 0;
+  font-size: 16px;
+}
+
+.custom-furniture-page .custom-faq__contact a:hover,
+.custom-furniture-page .custom-faq__contact a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 1000px) {
+  .custom-furniture-page .site-header {
+    min-height: 82px;
+    gap: 20px;
+  }
+
+  .custom-furniture-page .brand {
+    flex-basis: 130px;
+  }
+
+  .custom-furniture-page .brand img {
+    width: 128px;
+  }
+
+  .custom-furniture-page .primary-nav {
+    gap: 15px;
+  }
+
+  .custom-furniture-page .primary-nav a {
+    font-size: 11px;
+  }
+
+  .custom-furniture-page .custom-categories__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: auto;
+    align-items: start;
+  }
+
+  .custom-furniture-page .custom-category-row {
+    display: contents;
+  }
+
+  .custom-furniture-page .custom-category__image {
+    aspect-ratio: 1.2;
+  }
+
+  .custom-furniture-page .custom-category p {
+    font-size: 15px;
+  }
+
+  .custom-furniture-page .custom-faq__list,
+  .custom-furniture-page .custom-faq__contact {
+    width: min(78vw, 720px);
+  }
+}
+
+@media (max-width: 760px) {
+  .custom-furniture-page .site-header {
+    min-height: 76px;
+    gap: 12px;
+    padding: 12px 20px;
+  }
+
+  .custom-furniture-page .brand {
+    flex-basis: 122px;
+  }
+
+  .custom-furniture-page .brand img {
+    width: 120px;
+  }
+
+  .custom-furniture-page .header-actions {
+    gap: 12px;
+  }
+
+  .custom-furniture-page .primary-nav,
+  .custom-furniture-page .primary-nav.is-open {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    display: none;
+    align-items: stretch;
+    gap: 0;
+    margin: 0;
+    padding: 8px 20px 20px;
+    background: var(--ink);
+  }
+
+  .custom-furniture-page .primary-nav.is-open {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .custom-furniture-page .primary-nav a {
+    padding: 12px 0;
+    border-top: 1px solid #333;
+    font-size: 13px;
+  }
+
+  .custom-furniture-page .primary-nav a::after {
+    display: none;
+  }
+
+  .custom-furniture-page .site-search {
+    right: 10px;
+    width: calc(100vw - 20px);
+  }
+
+  .custom-furniture-page .custom-hero,
+  .custom-furniture-page .custom-intro,
+  .custom-furniture-page .custom-story {
+    width: calc(100% - 32px);
+  }
+
+  .custom-furniture-page .custom-hero {
+    min-height: 330px;
+    margin-top: 16px;
+    border-radius: 15px;
+    background-position: 45% center;
+  }
+
+  .custom-furniture-page .custom-hero__content {
+    padding: 24px;
+  }
+
+  .custom-furniture-page .custom-hero h1 {
+    font-size: clamp(36px, 9.5vw, 55px);
+  }
+
+  .custom-furniture-page .custom-hero__content p {
+    font-size: 12px;
+  }
+
+  .custom-furniture-page .custom-intro {
+    padding: 22px 4px 26px;
+  }
+
+  .custom-furniture-page .custom-intro p {
+    font-size: 16px;
+    line-height: 1.55;
+    text-align: left;
+  }
+
+  .custom-furniture-page .custom-story {
+    padding-block: 26px 38px;
+  }
+
+  .custom-furniture-page .custom-story__lead,
+  .custom-furniture-page .custom-story__statement {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .custom-furniture-page .custom-story__card {
+    padding: 24px 21px;
+    border-radius: 15px;
+  }
+
+  .custom-furniture-page .custom-story__copy-image {
+    min-height: 0;
+    flex: none;
+    aspect-ratio: 1.34;
+    border-radius: 15px;
+  }
+
+  .custom-furniture-page .custom-story__card h2 {
+    font-size: 32px;
+  }
+
+  .custom-furniture-page .custom-story__card p,
+  .custom-furniture-page .custom-story__statement p {
+    font-size: 15px;
+    text-align: left;
+  }
+
+  .custom-furniture-page .custom-story__visuals {
+    min-height: 0;
+    grid-template-rows: none;
+    grid-template-columns: 1fr;
+  }
+
+  .custom-furniture-page .custom-story__visuals img {
+    aspect-ratio: 1.6;
+    border-radius: 15px;
+  }
+
+  .custom-furniture-page .custom-story__statement {
+    margin-top: 26px;
+  }
+
+  .custom-furniture-page .custom-story__statement h2 {
+    padding: 0;
+    font-size: 36px;
+    line-height: 1.25;
+    text-align: left;
+  }
+
+  .custom-furniture-page .custom-story__statement p {
+    padding: 22px;
+    border-radius: 15px;
+  }
+
+  .custom-furniture-page .custom-categories {
+    padding-top: 24px;
+  }
+
+  .custom-furniture-page .custom-categories__grid {
+    width: calc(100% + 12px);
+    grid-template-columns: 1fr;
+    grid-auto-rows: auto;
+    gap: 8px;
+    margin-inline: -6px;
+  }
+
+  .custom-furniture-page .custom-category-row {
+    display: grid;
+    width: 100%;
+    gap: 8px;
+    margin-inline: 0;
+  }
+
+  .custom-furniture-page .custom-category-row--first {
+    grid-template-columns: 1.25fr 1fr 1fr .85fr;
+  }
+
+  .custom-furniture-page .custom-category-row--second {
+    grid-template-columns: .75fr 1.35fr .75fr 1.05fr;
+  }
+
+  .custom-furniture-page .custom-category-row--third {
+    grid-template-columns: 1.15fr 1fr 1.1fr .9fr;
+  }
+
+  .custom-furniture-page .custom-category {
+    min-height: 0;
+    padding: 8px;
+    border-radius: 12px;
+  }
+
+  .custom-furniture-page .custom-category h3 {
+    margin-bottom: 4px;
+    font-size: clamp(9px, 1.8vw, 12px);
+    line-height: 1.15;
+  }
+
+  .custom-furniture-page .custom-category p {
+    font-size: clamp(7px, 1.45vw, 8.5px);
+    line-height: 1.25;
+    text-align: left;
+  }
+
+  .custom-furniture-page .custom-category__image {
+    height: auto;
+    border-radius: 12px;
+  }
+
+  .custom-furniture-page .custom-category--bedroom-image {
+    aspect-ratio: .93;
+  }
+
+  .custom-furniture-page .custom-category--living-image {
+    aspect-ratio: .77;
+  }
+
+  .custom-furniture-page .custom-category--dining-image {
+    aspect-ratio: .77;
+  }
+
+  .custom-furniture-page .custom-category--office-image {
+    aspect-ratio: .72;
+  }
+
+  .custom-furniture-page .custom-category--storage-image {
+    aspect-ratio: .64;
+  }
+
+  .custom-furniture-page .custom-category--specialty-image {
+    aspect-ratio: .62;
+  }
+
+  .custom-furniture-page .custom-materials {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding-top: 50px;
+  }
+
+  .custom-furniture-page .custom-materials__copy {
+    padding-left: 0;
+  }
+
+  .custom-furniture-page .custom-materials h2 {
+    margin-bottom: 16px;
+    font-size: clamp(34px, 10.5vw, 42px);
+  }
+
+  .custom-furniture-page .custom-materials p {
+    font-size: 15px;
+    text-align: left;
+  }
+
+  .custom-furniture-page .custom-materials a {
+    margin-top: 20px;
+    font-size: 22px;
+  }
+
+  .custom-furniture-page .custom-materials > img {
+    aspect-ratio: 1.1;
+    border-radius: 15px;
+  }
+
+  .custom-furniture-page .custom-planning {
+    padding: 34px 18px;
+  }
+
+  .custom-furniture-page .custom-planning h2 {
+    font-size: 29px;
+  }
+
+  .custom-furniture-page .custom-planning p {
+    font-size: 15px;
+    line-height: 1.5;
+    text-align: left;
+  }
+
+  .custom-furniture-page .custom-faq {
+    padding: 30px 16px 38px;
+  }
+
+  .custom-furniture-page .custom-faq h2 {
+    font-size: 48px;
+  }
+
+  .custom-furniture-page .custom-faq__subtitle {
+    margin-bottom: 24px;
+    font-size: 18px;
+  }
+
+  .custom-furniture-page .custom-faq__list {
+    width: 100%;
+    gap: 12px;
+  }
+
+  .custom-furniture-page .custom-faq__item {
+    border-radius: 10px;
+  }
+
+  .custom-furniture-page .custom-faq__question {
+    min-height: 54px;
+    gap: 10px;
+    padding: 12px 14px;
+    font-size: 15px;
+  }
+
+  .custom-furniture-page .custom-faq__question .faq-toggle-icon {
+    font-size: 24px;
+  }
+
+  .custom-furniture-page .custom-faq__answer p {
+    padding-inline: 14px;
+    font-size: 14px;
+  }
+
+  .custom-furniture-page .custom-faq__item.is-open .custom-faq__answer p {
+    padding-bottom: 14px;
+  }
+
+  .custom-furniture-page .custom-faq__contact {
+    width: 100%;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 28px;
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 761px) and (max-width: 800px) {
+  .custom-furniture-page .site-header {
+    min-height: 76px;
+    gap: 12px;
+    padding: 12px 20px;
+  }
+
+  .custom-furniture-page .brand {
+    flex-basis: 122px;
+  }
+
+  .custom-furniture-page .brand img {
+    width: 120px;
+  }
+
+  .custom-furniture-page .header-actions {
+    gap: 12px;
+  }
+
+  .custom-furniture-page .primary-nav,
+  .custom-furniture-page .primary-nav.is-open {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    display: none;
+    align-items: stretch;
+    gap: 0;
+    margin: 0;
+    padding: 8px 20px 20px;
+    background: var(--ink);
+  }
+
+  .custom-furniture-page .primary-nav.is-open {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .custom-furniture-page .primary-nav a {
+    padding: 12px 0;
+    border-top: 1px solid #333;
+    font-size: 13px;
+  }
+
+  .custom-furniture-page .primary-nav a::after {
+    display: none;
+  }
+
+  .custom-furniture-page .site-search {
+    right: 10px;
+    width: calc(100vw - 20px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .custom-furniture-page *,
+  .custom-furniture-page *::before,
+  .custom-furniture-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .custom-furniture-page .custom-categories {
+    padding-top: 34px;
+  }
+
+  .custom-furniture-page .custom-categories__grid {
+    width: 100%;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-inline: 0;
+  }
+
+  .custom-furniture-page .custom-category-row {
+    display: contents;
+    width: auto;
+  }
+
+  .custom-furniture-page .custom-category {
+    padding: 21px;
+    border-radius: 15px;
+  }
+
+  .custom-furniture-page .custom-category h3 {
+    margin-bottom: 12px;
+    font-size: 18px;
+  }
+
+  .custom-furniture-page .custom-category p {
+    font-size: 14px;
+    line-height: 1.45;
+  }
+
+  .custom-furniture-page .custom-category__image {
+    aspect-ratio: 1.2;
+    border-radius: 15px;
+  }
+}

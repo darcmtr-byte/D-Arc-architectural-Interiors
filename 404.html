@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="Page not found at D-Arc Architectural Interiors. Return to the homepage to explore our interior design and architectural services.">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#050505">
+  <title>Page Not Found (404) | D-Arc Architectural Interiors</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "Outfit", sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      --ink: #050505;
+      --paper: #fff;
+      --highlight: #fff000;
+      --muted: #d7d7d7;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      min-height: 100svh;
+      margin: 0;
+      background: #f3f3f3;
+      color: var(--ink);
+    }
+
+    .not-found {
+      display: grid;
+      min-height: 100vh;
+      min-height: 100svh;
+      place-items: center;
+      padding: 24px;
+    }
+
+    .error-card {
+      width: min(100%, 820px);
+      padding: clamp(32px, 7vw, 76px);
+      border-radius: 28px;
+      background: var(--ink);
+      box-shadow: 0 24px 70px rgb(0 0 0 / 14%);
+      color: var(--paper);
+      text-align: center;
+    }
+
+    .brand {
+      display: inline-flex;
+      margin-bottom: clamp(28px, 5vw, 46px);
+    }
+
+    .brand img {
+      display: block;
+      width: clamp(148px, 22vw, 184px);
+      height: auto;
+    }
+
+    .eyebrow {
+      margin: 0 0 16px;
+      color: var(--highlight);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--highlight);
+      font-size: clamp(112px, 23vw, 220px);
+      font-weight: 700;
+      letter-spacing: -.09em;
+      line-height: .8;
+    }
+
+    h2 {
+      max-width: 600px;
+      margin: clamp(28px, 5vw, 44px) auto 12px;
+      font-size: clamp(24px, 4vw, 36px);
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    .description {
+      max-width: 540px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: clamp(15px, 2vw, 18px);
+      line-height: 1.6;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: clamp(28px, 5vw, 40px);
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 52px;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 0 22px;
+      border: 1px solid var(--highlight);
+      border-radius: 999px;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color 160ms ease, color 160ms ease, transform 160ms ease;
+    }
+
+    .button--primary {
+      background: var(--highlight);
+      color: var(--ink);
+    }
+
+    .button--secondary {
+      background: transparent;
+      color: var(--paper);
+      cursor: pointer;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+    }
+
+    .button--primary:hover {
+      background: var(--paper);
+      border-color: var(--paper);
+    }
+
+    .button--secondary:hover {
+      background: var(--highlight);
+      color: var(--ink);
+    }
+
+    .button:focus-visible,
+    .brand:focus-visible {
+      outline: 3px solid var(--highlight);
+      outline-offset: 4px;
+    }
+
+    .button svg {
+      width: .85em;
+      height: .85em;
+      fill: none;
+      stroke: currentColor;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-width: 1.8;
+    }
+
+    @media (max-width: 520px) {
+      .not-found {
+        padding: 16px;
+      }
+
+      .error-card {
+        padding: 38px 22px;
+        border-radius: 20px;
+      }
+
+      .eyebrow {
+        font-size: 10px;
+      }
+
+      .actions {
+        flex-direction: column;
+      }
+
+      .button {
+        width: 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="not-found">
+    <section class="error-card" aria-labelledby="error-title">
+      <a class="brand" href="home.html" aria-label="D-Arc Architectural Interiors home">
+        <img src="images/d-arc-logo%201.png" alt="D-Arc Architectural Interiors">
+      </a>
+      <p class="eyebrow">Page not found</p>
+      <h1 id="error-title">404</h1>
+      <h2>Oops! The page you're looking for can't be found.</h2>
+      <p class="description">The page may have been moved, removed, or the link may be incorrect.</p>
+      <div class="actions">
+        <a class="button button--primary" href="home.html">
+          Back to Home
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+        </a>
+        <button class="button button--secondary" id="go-back" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"></path></svg>
+          Go Back
+        </button>
+      </div>
+    </section>
+  </main>
+  <script>
+    document.getElementById("go-back").addEventListener("click", function () {
+      if (window.history.length > 1) {
+        window.history.back();
+      } else {
+        window.location.href = "https://www.darcinterior.com/";
+      }
+    });
+  </script>
+</body>
+</html>

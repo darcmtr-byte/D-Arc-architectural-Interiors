@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="House | D-Arc Architectural Interiors">
+  <title>House | D-Arc Architectural Interiors</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="blog.css">
+<link rel="canonical" href="https://www.darcinterior.com/blog-house.html">
+  <script type="application/ld+json">
+{
+    "@context":  "https://schema.org",
+    "@graph":  [
+                   {
+                       "@type":  "ImageObject",
+                       "@id":  "https://www.darcinterior.com/blog-house.html#primaryimage",
+                       "url":  "https://www.darcinterior.com/images/modern-luxury-interior-design-banner-d-arc-architectural-interiors.webp",
+                       "contentUrl":  "https://www.darcinterior.com/images/modern-luxury-interior-design-banner-d-arc-architectural-interiors.webp",
+                       "name":  "Warm modern living room designed by D-Arc Architectural Interiors",
+                       "caption":  "Warm modern living room designed by D-Arc Architectural Interiors",
+                       "representativeOfPage":  true
+                   },
+                   {
+                       "@type":  "WebPage",
+                       "@id":  "https://www.darcinterior.com/blog-house.html#webpage",
+                       "url":  "https://www.darcinterior.com/blog-house.html",
+                       "name":  "House",
+                       "description":  "House | D-Arc Architectural Interiors",
+                       "isPartOf":  {
+                                        "@id":  "https://www.darcinterior.com/#website"
+                                    },
+                       "publisher":  {
+                                         "@id":  "https://www.darcinterior.com/#organization"
+                                     },
+                       "inLanguage":  "en",
+                       "primaryImageOfPage":  {
+                                                  "@id":  "https://www.darcinterior.com/blog-house.html#primaryimage"
+                                              },
+                       "about":  {
+                                     "@type":  "Thing",
+                                     "name":  "House"
+                                 },
+                       "keywords":  "House"
+                   }
+               ]
+}
+</script>
+  </head>
+<body class="home-page blog-page blog-tag-page">
+  <header class="site-header">
+    <a class="brand" href="home.html" aria-label="D-Arc home">
+      <img src="images/d-arc-logo%201.png" alt="D-Arc Architectural Interiors">
+    </a>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="home.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="expertises.html">Expertises</a>
+      <a href="our-works.html">Our Works</a>
+      <a href="company.html">Company</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button search-toggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="site-search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+      </button>
+      <button class="icon-button menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <form class="site-search" id="site-search" role="search" hidden>
+      <label class="visually-hidden" for="site-search-input">Search this page</label>
+      <input id="site-search-input" type="search" placeholder="Search this page">
+      <button type="submit">Search</button>
+    </form>
+  </header>
+
+  <main>
+    <section class="blog-hero" aria-labelledby="tag-title">
+      <img class="blog-hero__image" src="images/modern-luxury-interior-design-banner-d-arc-architectural-interiors.webp" alt="Warm modern living room designed by D-Arc Architectural Interiors">
+      <div class="blog-hero__shade"></div>
+      <h1 id="tag-title">House</h1>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      const navigation = document.querySelector("#primary-nav");
+      const menuToggle = document.querySelector(".menu-toggle");
+      menuToggle.addEventListener("click", () => {
+        const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+        menuToggle.setAttribute("aria-expanded", String(!isOpen));
+        menuToggle.setAttribute("aria-label", isOpen ? "Open navigation menu" : "Close navigation menu");
+        navigation.classList.toggle("is-open", !isOpen);
+      });
+    })();
+  </script>
+  <script src="site-navigation.js"></script>
+  <script src="footer.js"></script>
+</body>
+</html>

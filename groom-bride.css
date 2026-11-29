@@ -1,0 +1,740 @@
+.groom-bride-page {
+  --ink: #050505;
+  --paper: #fff;
+  --highlight: #fff000;
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.groom-bride-page *,
+.groom-bride-page *::before,
+.groom-bride-page *::after {
+  box-sizing: border-box;
+}
+
+.groom-bride-page img {
+  display: block;
+  max-width: 100%;
+}
+
+.groom-bride-page a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.groom-bride-page button,
+.groom-bride-page input {
+  font: inherit;
+}
+
+.groom-bride-page .site-header {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  min-height: 90px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 34px;
+  padding: 18px max(2.3vw, calc((100vw - 1600px) / 2));
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.groom-bride-page .brand {
+  flex: 0 0 170px;
+}
+
+.groom-bride-page .brand img {
+  width: 150px;
+  height: auto;
+}
+
+.groom-bride-page .primary-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: clamp(18px, 2.4vw, 38px);
+  margin-left: auto;
+}
+
+.groom-bride-page .primary-nav a {
+  position: relative;
+  padding-block: 8px;
+  font-size: 13px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.groom-bride-page .primary-nav a::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  background: var(--highlight);
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 180ms ease;
+}
+
+.groom-bride-page .primary-nav a:hover::after,
+.groom-bride-page .primary-nav a:focus-visible::after,
+.groom-bride-page .primary-nav a.is-current::after {
+  transform: scaleX(1);
+}
+
+.groom-bride-page .header-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.groom-bride-page .icon-button {
+  display: inline-flex;
+  width: 30px;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.groom-bride-page .search-toggle svg {
+  width: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+}
+
+.groom-bride-page .menu-toggle {
+  flex-direction: column;
+  gap: 5px;
+}
+
+.groom-bride-page .menu-toggle span {
+  width: 20px;
+  height: 1px;
+  background: currentColor;
+  transition: transform 180ms ease;
+}
+
+.groom-bride-page .menu-toggle[aria-expanded="true"] span:first-child {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.groom-bride-page .menu-toggle[aria-expanded="true"] span:nth-child(2) {
+  opacity: 0;
+}
+
+.groom-bride-page .menu-toggle[aria-expanded="true"] span:last-child {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
+.groom-bride-page .site-search {
+  position: absolute;
+  top: 100%;
+  right: max(2.3vw, calc((100vw - 1600px) / 2));
+  display: flex;
+  width: min(420px, 91vw);
+  gap: 8px;
+  padding: 12px;
+  background: var(--ink);
+  box-shadow: 0 10px 24px rgb(0 0 0 / 22%);
+}
+
+.groom-bride-page .site-search[hidden] {
+  display: none;
+}
+
+.groom-bride-page .site-search input {
+  min-width: 0;
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #6f6f6f;
+  background: #171717;
+  color: var(--paper);
+}
+
+.groom-bride-page .site-search button {
+  padding: 10px 14px;
+  border: 0;
+  background: var(--highlight);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.groom-bride-page .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.groom-bride-page .groom-hero,
+.groom-bride-page .groom-intro,
+.groom-bride-page .groom-content-wrap {
+  width: min(100% - 4.6vw, 1680px);
+  margin-inline: auto;
+}
+
+.groom-bride-page .groom-hero {
+  display: grid;
+  min-height: clamp(330px, 32vw, 520px);
+  place-items: center;
+  margin-top: 26px;
+  overflow: hidden;
+  border-radius: 20px;
+  background:
+    linear-gradient(rgb(0 0 0 / 58%), rgb(0 0 0 / 58%)),
+    url("images/luxury-groom-and-bride-bedroom-interior-design.webp") center 52% / cover no-repeat;
+  color: var(--paper);
+  text-align: center;
+}
+
+.groom-bride-page .groom-hero__content {
+  padding: 35px 20px;
+}
+
+.groom-bride-page .groom-hero__content p {
+  margin: 0 0 4px;
+  font-size: clamp(14px, 1.4vw, 20px);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.groom-bride-page .groom-hero h1 {
+  margin: 0;
+  font-size: clamp(40px, 5.2vw, 82px);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.groom-bride-page .groom-hero h1 span {
+  color: var(--highlight);
+}
+
+.groom-bride-page .groom-intro {
+  padding: 26px 18px 34px;
+}
+
+.groom-bride-page .groom-intro p {
+  margin: 0;
+  font-size: clamp(16px, 1.65vw, 23px);
+  line-height: 1.62;
+  text-align: justify;
+}
+
+.groom-bride-page .groom-dark-content {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.groom-bride-page .groom-content-wrap {
+  padding-block: clamp(30px, 4vw, 58px) 52px;
+}
+
+.groom-bride-page .groom-story {
+  display: grid;
+  min-height: 440px;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.08fr);
+  gap: 16px;
+  align-items: stretch;
+}
+
+.groom-bride-page .groom-story__copy {
+  padding: clamp(24px, 2.3vw, 36px);
+  border-radius: 18px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.groom-bride-page .groom-story__copy h2 {
+  margin: 0 0 12px;
+  font-size: clamp(36px, 3.55vw, 52px);
+  font-weight: 400;
+  line-height: 1.18;
+  text-transform: uppercase;
+}
+
+.groom-bride-page .groom-story__copy p {
+  margin: 0;
+  font-size: clamp(15px, 1.3vw, 18px);
+  line-height: 1.5;
+}
+
+.groom-bride-page .groom-story > img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.5;
+  border-radius: 18px;
+  object-fit: cover;
+  object-position: center 54%;
+}
+
+.groom-bride-page .groom-features {
+  display: grid;
+  gap: 18px;
+  padding-top: clamp(42px, 5vw, 72px);
+}
+
+.groom-bride-page .groom-feature {
+  display: grid;
+  min-height: 330px;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: 16px;
+}
+
+.groom-bride-page .groom-feature:nth-child(2) {
+  order: 3;
+}
+
+.groom-bride-page .groom-feature:nth-child(3) {
+  order: 2;
+}
+
+.groom-bride-page .groom-feature--reverse {
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+}
+
+.groom-bride-page .groom-feature--reverse .groom-feature__copy {
+  order: 2;
+}
+
+.groom-bride-page .groom-feature--reverse > img {
+  order: 1;
+}
+
+.groom-bride-page .groom-feature__copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(24px, 3vw, 44px);
+  border-radius: 18px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.groom-bride-page .groom-feature__copy h2 {
+  margin: 0 0 12px;
+  font-size: clamp(27px, 2.8vw, 40px);
+  font-weight: 400;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.groom-bride-page .groom-feature__copy p {
+  margin: 0;
+  font-size: clamp(15px, 1.35vw, 19px);
+  line-height: 1.52;
+}
+
+.groom-bride-page .groom-feature > img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.5;
+  border-radius: 18px;
+  object-fit: cover;
+}
+
+.groom-bride-page .groom-finale {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 20px;
+  align-items: center;
+  padding-top: clamp(54px, 6vw, 86px);
+}
+
+.groom-bride-page .groom-finale__copy {
+  padding: clamp(18px, 3vw, 44px);
+}
+
+.groom-bride-page .groom-finale h2 {
+  margin: 0;
+  font-size: clamp(32px, 4vw, 58px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.groom-bride-page .groom-finale > img {
+  width: 100%;
+  aspect-ratio: 1.55;
+  border-radius: 18px;
+  object-fit: cover;
+}
+
+.groom-bride-page .groom-faq {
+  padding: 34px max(2.3vw, calc((100vw - 1680px) / 2)) 56px;
+  background:
+    linear-gradient(rgb(0 0 0 / 68%), rgb(0 0 0 / 72%)),
+    url("images/bride-and-groom-bedroom-design-faqs.webp") center 48% / cover no-repeat;
+  color: var(--paper);
+}
+
+.groom-bride-page .groom-faq__inner {
+  width: min(100%, 1680px);
+  margin-inline: auto;
+}
+
+.groom-bride-page .groom-faq h2 {
+  margin: 0;
+  font-size: clamp(48px, 5vw, 72px);
+  font-weight: 700;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.groom-bride-page .groom-faq__subtitle {
+  margin: 5px 0 34px;
+  font-size: clamp(19px, 2vw, 28px);
+  text-align: center;
+}
+
+.groom-bride-page .groom-faq__list {
+  display: grid;
+  width: min(58vw, 1000px);
+  gap: 16px;
+  margin-inline: auto;
+}
+
+.groom-bride-page .groom-faq__item {
+  overflow: hidden;
+  border-radius: 13px;
+  background: #777;
+}
+
+.groom-bride-page .groom-faq__item h3 {
+  margin: 0;
+}
+
+.groom-bride-page .groom-faq__question {
+  display: flex;
+  width: 100%;
+  min-height: 56px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 13px 20px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font-size: clamp(15px, 1.55vw, 21px);
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.groom-bride-page .groom-faq__question .faq-toggle-icon {
+  flex: 0 0 auto;
+  font-size: 27px;
+  line-height: 1;
+}
+
+.groom-bride-page .groom-faq__answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 260ms ease;
+}
+
+.groom-bride-page .groom-faq__answer > div {
+  overflow: hidden;
+}
+
+.groom-bride-page .groom-faq__answer p {
+  margin: 0;
+  padding: 0 20px;
+  font-size: 16px;
+  line-height: 1.55;
+  opacity: 0;
+  transition: opacity 180ms ease, padding 260ms ease;
+}
+
+.groom-bride-page .groom-faq__item.is-open .groom-faq__answer {
+  grid-template-rows: 1fr;
+}
+
+.groom-bride-page .groom-faq__item.is-open .groom-faq__answer p {
+  padding-bottom: 18px;
+  opacity: 1;
+}
+
+.groom-bride-page .groom-faq__contact {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  width: min(58vw, 1000px);
+  margin: 38px auto 0;
+  font-size: 16px;
+}
+
+.groom-bride-page .groom-faq__contact a:hover,
+.groom-bride-page .groom-faq__contact a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 1000px) {
+  .groom-bride-page .site-header {
+    min-height: 82px;
+    gap: 20px;
+  }
+
+  .groom-bride-page .brand {
+    flex-basis: 130px;
+  }
+
+  .groom-bride-page .brand img {
+    width: 128px;
+  }
+
+  .groom-bride-page .primary-nav {
+    gap: 15px;
+  }
+
+  .groom-bride-page .primary-nav a {
+    font-size: 11px;
+  }
+
+  .groom-bride-page .groom-story {
+    min-height: 390px;
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+
+  .groom-bride-page .groom-faq__list,
+  .groom-bride-page .groom-faq__contact {
+    width: min(78vw, 720px);
+  }
+}
+
+@media (max-width: 760px) {
+  .groom-bride-page .site-header {
+    min-height: 76px;
+    gap: 12px;
+    padding: 12px 20px;
+  }
+
+  .groom-bride-page .brand {
+    flex-basis: 122px;
+  }
+
+  .groom-bride-page .brand img {
+    width: 120px;
+  }
+
+  .groom-bride-page .header-actions {
+    gap: 12px;
+  }
+
+  .groom-bride-page .primary-nav,
+  .groom-bride-page .primary-nav.is-open {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    display: none;
+    align-items: stretch;
+    gap: 0;
+    margin: 0;
+    padding: 8px 20px 20px;
+    background: var(--ink);
+  }
+
+  .groom-bride-page .primary-nav.is-open {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .groom-bride-page .primary-nav a {
+    padding: 12px 0;
+    border-top: 1px solid #333;
+    font-size: 13px;
+  }
+
+  .groom-bride-page .primary-nav a::after {
+    display: none;
+  }
+
+  .groom-bride-page .site-search {
+    right: 10px;
+    width: calc(100vw - 20px);
+  }
+
+  .groom-bride-page .groom-hero,
+  .groom-bride-page .groom-intro,
+  .groom-bride-page .groom-content-wrap {
+    width: calc(100% - 32px);
+  }
+
+  .groom-bride-page .groom-hero {
+    min-height: 330px;
+    margin-top: 16px;
+    border-radius: 15px;
+    background-position: 52% center;
+  }
+
+  .groom-bride-page .groom-hero h1 {
+    font-size: clamp(36px, 10vw, 55px);
+  }
+
+  .groom-bride-page .groom-hero__content p {
+    font-size: 12px;
+  }
+
+  .groom-bride-page .groom-intro {
+    padding: 22px 4px 26px;
+  }
+
+  .groom-bride-page .groom-intro p {
+    font-size: 16px;
+    line-height: 1.55;
+    text-align: left;
+  }
+
+  .groom-bride-page .groom-content-wrap {
+    padding-block: 26px 38px;
+  }
+
+  .groom-bride-page .groom-story,
+  .groom-bride-page .groom-feature,
+  .groom-bride-page .groom-feature--reverse,
+  .groom-bride-page .groom-finale {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .groom-bride-page .groom-story {
+    min-height: 0;
+  }
+
+  .groom-bride-page .groom-story__copy,
+  .groom-bride-page .groom-feature__copy {
+    padding: 24px 21px;
+    border-radius: 15px;
+  }
+
+  .groom-bride-page .groom-story__copy h2 {
+    font-size: 32px;
+  }
+
+  .groom-bride-page .groom-story__copy p,
+  .groom-bride-page .groom-feature__copy p {
+    font-size: 15px;
+    text-align: left;
+  }
+
+  .groom-bride-page .groom-story > img {
+    aspect-ratio: 1.15;
+    border-radius: 12px;
+  }
+
+  .groom-bride-page .groom-features {
+    gap: 24px;
+    padding-top: 34px;
+  }
+
+  .groom-bride-page .groom-feature {
+    min-height: 0;
+  }
+
+  .groom-bride-page .groom-feature__copy h2 {
+    font-size: 24px;
+  }
+
+  .groom-bride-page .groom-feature > img {
+    height: auto;
+    aspect-ratio: 1.4;
+    border-radius: 14px;
+  }
+
+  .groom-bride-page .groom-feature--reverse .groom-feature__copy,
+  .groom-bride-page .groom-feature--reverse > img {
+    order: initial;
+  }
+
+  .groom-bride-page .groom-finale {
+    padding-top: 46px;
+  }
+
+  .groom-bride-page .groom-finale__copy {
+    padding: 0;
+  }
+
+  .groom-bride-page .groom-finale h2 {
+    font-size: 30px;
+  }
+
+  .groom-bride-page .groom-finale > img {
+    aspect-ratio: 1.3;
+    border-radius: 14px;
+  }
+
+  .groom-bride-page .groom-faq {
+    padding: 30px 16px 38px;
+  }
+
+  .groom-bride-page .groom-faq h2 {
+    font-size: 48px;
+  }
+
+  .groom-bride-page .groom-faq__subtitle {
+    margin-bottom: 24px;
+    font-size: 18px;
+  }
+
+  .groom-bride-page .groom-faq__list {
+    width: 100%;
+    gap: 12px;
+  }
+
+  .groom-bride-page .groom-faq__item {
+    border-radius: 10px;
+  }
+
+  .groom-bride-page .groom-faq__question {
+    min-height: 54px;
+    gap: 10px;
+    padding: 12px 14px;
+    font-size: 15px;
+  }
+
+  .groom-bride-page .groom-faq__question .faq-toggle-icon {
+    font-size: 24px;
+  }
+
+  .groom-bride-page .groom-faq__answer p {
+    padding-inline: 14px;
+    font-size: 14px;
+  }
+
+  .groom-bride-page .groom-faq__item.is-open .groom-faq__answer p {
+    padding-bottom: 14px;
+  }
+
+  .groom-bride-page .groom-faq__contact {
+    width: 100%;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 28px;
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .groom-bride-page *,
+  .groom-bride-page *::before,
+  .groom-bride-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
